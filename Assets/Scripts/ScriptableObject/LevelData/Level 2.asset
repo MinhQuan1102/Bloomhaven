@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d56c007ff81a42df8779b92c0f145e6, type: 3}
+  m_Name: Level 2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataSO
+  Width: 14
+  Height: 13
+  listStartingPosition:
+  - x: 0
+    z: 5
+  - x: 0
+    z: 4
+  - x: 1
+    z: 5
+  - x: 1
+    z: 4
+  listEnemySpawner:
+  - gridCoordinate:
+      x: 2
+      z: 3
+    enemy: {fileID: 8136163972187210995, guid: 33c7669afd0bd4855b959c7a942570f8, type: 3}
+    room: 1
+  - gridCoordinate:
+      x: 3
+      z: 4
+    enemy: {fileID: 8136163972187210995, guid: cb6fa4646c1ad4d60b7d847d2e5dccad, type: 3}
+    room: 1
+  - gridCoordinate:
+      x: 3
+      z: 3
+    enemy: {fileID: 2092820865705540823, guid: a988a20d2675a46f0a1d6c0dd3546b4c, type: 3}
+    room: 1
+  - gridCoordinate:
+      x: 6
+      z: 3
+    enemy: {fileID: 9092578485443730272, guid: c848d58d213384b16b9ad3ed9c4a6767, type: 3}
+    room: 2
+  - gridCoordinate:
+      x: 6
+      z: 5
+    enemy: {fileID: 9092578485443730272, guid: c848d58d213384b16b9ad3ed9c4a6767, type: 3}
+    room: 2
+  - gridCoordinate:
+      x: 6
+      z: 7
+    enemy: {fileID: 2092820865705540823, guid: 06b50a1bf053049908ff708e56817740, type: 3}
+    room: 2
+  - gridCoordinate:
+      x: 10
+      z: 7
+    enemy: {fileID: 8136163972187210995, guid: cb6fa4646c1ad4d60b7d847d2e5dccad, type: 3}
+    room: 3
+  - gridCoordinate:
+      x: 11
+      z: 8
+    enemy: {fileID: 8136163972187210995, guid: cb6fa4646c1ad4d60b7d847d2e5dccad, type: 3}
+    room: 3
+  - gridCoordinate:
+      x: 12
+      z: 9
+    enemy: {fileID: 2092820865705540823, guid: 06b50a1bf053049908ff708e56817740, type: 3}
+    room: 3
+  - gridCoordinate:
+      x: 11
+      z: 4
+    enemy: {fileID: 9092578485443730272, guid: 8a00fe19a27004661a31e3ba7abb763f, type: 3}
+    room: 3
+  listTrapSpawner:
+  - gridCoordinate:
+      x: 3
+      z: 5
+    listEffect: 
+    room: 1
+  - gridCoordinate:
+      x: 1
+      z: 3
+    listEffect: 
+    room: 1
+  - gridCoordinate:
+      x: 9
+      z: 7
+    listEffect: 
+    room: 1
+  - gridCoordinate:
+      x: 12
+      z: 7
+    listEffect: 
+    room: 3
+  listGoldSpawner:
+  - gridCoordinate:
+      x: 4
+      z: 4
+    room: 1
+  - gridCoordinate:
+      x: 7
+      z: 9
+    room: 3
+  - gridCoordinate:
+      x: 7
+      z: 8
+    room: 3
+  - gridCoordinate:
+      x: 12
+      z: 9
+    room: 3
+  - gridCoordinate:
+      x: 12
+      z: 8
+    room: 3
+  - gridCoordinate:
+      x: 12
+      z: 8
+    room: 3
+  listChestSpawner:
+  - gridCoordinate:
+      x: 11
+      z: 10
+    room: 3

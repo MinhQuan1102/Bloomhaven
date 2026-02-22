@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c53e0b4daeac42efa958d63704e2d57, type: 3}
+  m_Name: Brute
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterSO
+  Name: Brute
+  Avatar: {fileID: 21300000, guid: 838241411f2bd42d3afdc1d3e54391b1, type: 3}
+  Icon: {fileID: 21300000, guid: 13d31561c27b542fea2c717c15f59fcb, type: 3}
+  CardBackground: {fileID: 21300000, guid: c876b8ae5c0264e309f830c767796ce7, type: 3}
+  MaxAbilityCard: 10
+  Key: BRUTE
+  HeroLevelStats:
+  - MaxHealth: 10
+  - MaxHealth: 12
+  - MaxHealth: 14
+  - MaxHealth: 16
+  - MaxHealth: 18
+  - MaxHealth: 20
+  EnemyLevelStats: []

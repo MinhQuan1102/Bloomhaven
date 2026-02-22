@@ -1,0 +1,19 @@
+public enum EGameState
+{
+    DeckSelection,
+    CardSelection,
+    EnemyTurn,
+    DisplayEnemyAction,
+    AbilitySelection,
+    TargetSelection,
+    MovementSelection,
+    ConfirmTarget,
+    DealDamage,
+    Burn1AvaiableCard,
+    Burn2DiscardedCards,
+    FinishAction,
+    ShortRest, 
+    LongRest,
+    PerformLongRest,
+    EndGame
+}

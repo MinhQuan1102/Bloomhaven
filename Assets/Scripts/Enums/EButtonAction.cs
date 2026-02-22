@@ -1,0 +1,21 @@
+public enum EActionButtonType
+{
+    StartGame,
+    EndSelection,
+    UndoAction,
+    ConfirmTarget,
+    SkipAction,
+    ClearTarget,
+    EndTurn,
+    Remove1Card,
+    Remove2DiscardedCard,
+    ReceiveDamage,
+    BurnCardShortRest,
+    BurnCardLongRest,
+    BurnCardTakeDamage,
+    Redraw,
+    ChooseAnotherCard,
+    ChooseAnotherCardLongRest,
+    Continue,
+    ConfirmLongRest
+}
